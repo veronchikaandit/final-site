@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="uk">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Aventurarse — іспанське кафе в Ужгороді</title>
+        <meta
+            name="description"
+            content="Aventurarse — кафе іспанської кухні в Ужгороді: паелья, тапас, чуррос і атмосфера Середземномор’я. Меню та бронювання столика."
+        />
+        <meta name="theme-color" content="#fff8ec" />
+        <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&display=swap"
+        />
+        <link rel="stylesheet" href="css/style.css" />
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Restaurant",
+                "name": "Aventurarse",
+                "description": "Кафе іспанської кухні в Ужгороді.",
+                "url": "https://aventurarse.example/",
+                "image": "https://aventurarse.example/img/hero-sea.svg",
+                "servesCuisine": "Spanish",
+                "priceRange": "₴₴",
+                "telephone": "+380311234567",
+                "email": "hola@aventurarse.example",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "вул. Корзо, 1",
+                    "addressLocality": "Ужгород",
+                    "addressRegion": "Закарпатська область",
+                    "addressCountry": "UA"
+                },
+                "foundingDate": "2026",
+                "hasMenu": "https://aventurarse.example/menu.html",
+                "openingHoursSpecification": {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                    "opens": "10:00",
+                    "closes": "22:00"
+                }
+            }
+        </script>
+    </head>
+    <body class="page">
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a class="brand" href="index.html"
+                    ><img class="brand__logo" src="img/favicon.svg" width="64" height="64" alt="" />Aventurarse</a
+                >
+                <nav class="nav" aria-label="Головна навігація">
+                    <ul class="nav__list">
+                        <li><a class="nav__link" href="index.html" aria-current="page">Головна</a></li>
+                        <li><a class="nav__link" href="menu.html">Меню</a></li>
+                        <li><a class="nav__link" href="paella.html">Страва дня</a></li>
+                        <li><a class="nav__link" href="about.html">Про нас</a></li>
+                        <li><a class="nav__link" href="contacts.html">Контакти</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main class="main">
+            <section class="container hero">
+                <div class="hero__content">
+                    <p class="tagline"><span lang="es">¡Hola!</span> Раді вітати вас в Ужгороді</p>
+                    <h1 class="title-xl"><span class="hero__mark">Aventurarse</span> — Іспанія стає ближчою</h1>
+                    <p class="lead">
+                        Кафе, створене з любові до Іспанії, її культури та гастрономії. Тут кожна страва — маленька
+                        подорож.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="btn" href="menu.html">Переглянути меню</a>
+                        <a class="btn btn--light" href="contacts.html">Забронювати столик</a>
+                    </div>
+                    <ul class="hero__facts">
+                        <li>Відкрились у 2026 році</li>
+                        <li>9 страв у меню</li>
+                        <li>Щодня 10:00–22:00</li>
+                    </ul>
+                </div>
+                <div class="hero__media">
+                    <div class="hero__frame">
+                        <picture>
+                            <source media="(width < 56rem)" srcset="img/hero-sea-wide.svg" width="1200" height="850" />
+                            <img
+                                class="hero__image"
+                                src="img/hero-sea.svg"
+                                width="800"
+                                height="1000"
+                                alt="Іспанське узбережжя: біла будівля з арками, червоний дах, апельсинове дерево та вітрильник у морі"
+                            />
+                        </picture>
+                    </div>
+                    <img class="hero__fruit" src="img/citrus-cluster.svg" width="200" height="200" alt="" />
+                </div>
+            </section>
+
+            <div class="divider" role="presentation"></div>
+
+            <section class="section">
+                <div class="container split">
+                    <div>
+                        <h2 class="title-md">Маленька подорож без виїзду з міста</h2>
+                        <p class="text">
+                            Наша ідея народилася з бажання подарувати можливість познайомитися з Іспанією ближче, навіть
+                            не залишаючи рідного Ужгорода.
+                        </p>
+                        <p class="text">
+                            Відвідування Aventurarse — не просто перерва на їжу, а подорож, сповнена нових смаків і
+                            вражень.
+                        </p>
+                        <p class="section__foot"><a class="link-arrow" href="about.html">Читати нашу історію</a></p>
+                    </div>
+                    <aside class="pullquote">
+                        <p lang="es">Aventurarse — наважитися на пригоду.</p>
+                        <span class="pullquote__cite">Так звучить наша назва іспанською</span>
+                    </aside>
+                </div>
+            </section>
+
+            <section class="section section--sea">
+                <div class="container">
+                    <div class="section__head">
+                        <h2 class="title-md">Чому гості обирають Aventurarse</h2>
+                    </div>
+                    <ul class="features">
+                        <li class="feature">
+                            <span class="feature__icon"
+                                ><svg class="feature__svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <path d="M4 13h16a8 8 0 0 1-16 0Z" />
+                                    <path d="M8 9c0-2 2-2 2-4M13 9c0-2 2-2 2-4" />
+                                    </svg
+                            ></span>
+                            <h3 class="title-sm">Автентичні рецепти</h3>
+                            <p>Готуємо класику іспанської кухні за традиційними рецептами: від тапас до паельї.</p>
+                        </li>
+                        <li class="feature">
+                            <span class="feature__icon feature__icon--sea"
+                                ><svg class="feature__svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <circle cx="12" cy="13" r="7" />
+                                    <path d="M12 6c0-2 1-3 3-3M12 13l3-2" /></svg
+                            ></span>
+                            <h3 class="title-sm">Свіжі інгредієнти</h3>
+                            <p>Лимони, мандарини, томати й морепродукти — ключові смаки сонячного узбережжя.</p>
+                        </li>
+                        <li class="feature">
+                            <span class="feature__icon feature__icon--coral"
+                                ><svg class="feature__svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <path d="M3 17c3 0 3-2 6-2s3 2 6 2 3-2 6-2M3 12c3 0 3-2 6-2s3 2 6 2 3-2 6-2" />
+                                    <circle cx="17" cy="5" r="2" /></svg
+                            ></span>
+                            <h3 class="title-sm">Атмосфера Середземномор’я</h3>
+                            <p>Світлі арки, цитруси й море в деталях: тут легко відчути характер Іспанії.</p>
+                        </li>
+                        <li class="feature">
+                            <span class="feature__icon feature__icon--leaf"
+                                ><svg class="feature__svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <circle cx="9" cy="8" r="3" />
+                                    <circle cx="17" cy="9" r="2.5" />
+                                    <path d="M3 20c0-4 3-6 6-6s6 2 6 6M15 15c3 0 6 1 6 5" /></svg
+                            ></span>
+                            <h3 class="title-sm">Для сімей і компаній</h3>
+                            <p>Тапас зручно ділити на всіх, а великі столи — збирати друзів і родину.</p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="container">
+                    <div class="section__head">
+                        <h2 class="title-md">Смаки Іспанії з нашого меню</h2>
+                        <p class="lead">Три страви, з яких варто почати знайомство.</p>
+                    </div>
+                    <ul class="card-grid">
+                        <li class="card-grid__item">
+                            <article class="dish-card">
+                                <picture class="dish-card__picture"
+                                    ><img
+                                        class="dish-card__image"
+                                        src="img/dish-paella.svg"
+                                        width="480"
+                                        height="360"
+                                        alt="Широка сковорода з паельєю: рис з шафраном, креветки, мідії та лимон"
+                                        loading="lazy"
+                                /></picture>
+                                <div class="dish-card__body">
+                                    <h3 class="title-sm" lang="es">
+                                        <a class="link-arrow" href="paella.html">Paella valenciana</a>
+                                    </h3>
+                                    <p class="dish-card__origin">Паелья по-валенсійськи</p>
+                                    <p class="dish-card__text">
+                                        Рис із шафраном, курка, морепродукти та овочі, приготовані на відкритому вогні у
+                                        широкій сковороді.
+                                    </p>
+                                    <div class="dish-card__foot">
+                                        <p class="dish-card__price">390 ₴</p>
+                                        <span class="tag tag--coral">Основні</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="card-grid__item">
+                            <article class="dish-card">
+                                <picture class="dish-card__picture"
+                                    ><img
+                                        class="dish-card__image"
+                                        src="img/dish-tortilla.svg"
+                                        width="480"
+                                        height="360"
+                                        alt="Круглий шматок іспанської тортильї з вирізаною скибкою"
+                                        loading="lazy"
+                                /></picture>
+                                <div class="dish-card__body">
+                                    <h3 class="title-sm" lang="es">
+                                        <a class="link-arrow" href="menu.html">Tortilla española</a>
+                                    </h3>
+                                    <p class="dish-card__origin">Іспанська тортилья</p>
+                                    <p class="dish-card__text">
+                                        Ніжний омлет із картоплею та цибулею, який подають теплим або кімнатної
+                                        температури.
+                                    </p>
+                                    <div class="dish-card__foot">
+                                        <p class="dish-card__price">180 ₴</p>
+                                        <span class="tag tag--coral">Основні</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="card-grid__item">
+                            <article class="dish-card">
+                                <picture class="dish-card__picture"
+                                    ><img
+                                        class="dish-card__image"
+                                        src="img/dish-churros.svg"
+                                        width="480"
+                                        height="360"
+                                        alt="Чуррос біля чашки гарячого шоколаду"
+                                        loading="lazy"
+                                /></picture>
+                                <div class="dish-card__body">
+                                    <h3 class="title-sm" lang="es">
+                                        <a class="link-arrow" href="menu.html">Churros con chocolate</a>
+                                    </h3>
+                                    <p class="dish-card__origin">Чуррос з гарячим шоколадом</p>
+                                    <p class="dish-card__text">
+                                        Хрусткі палички з заварного тіста з корицею та чашка густого гарячого шоколаду.
+                                    </p>
+                                    <div class="dish-card__foot">
+                                        <p class="dish-card__price">150 ₴</p>
+                                        <span class="tag tag--sea">Десерти</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                    </ul>
+                    <p class="section__foot"><a class="btn btn--light" href="menu.html">Усе меню</a></p>
+                </div>
+            </section>
+
+            <section class="section section--lemon">
+                <div class="container">
+                    <div class="section__head">
+                        <h2 class="title-md">Відгуки гостей</h2>
+                    </div>
+                    <ul class="reviews">
+                        <li>
+                            <figure class="review">
+                                <blockquote class="review__quote" cite="https://aventurarse.example/reviews">
+                                    <p>
+                                        Паелья — майже як у Валенсії. Сіли на обід, а вийшли з відчуттям короткої
+                                        відпустки.
+                                    </p>
+                                </blockquote>
+                                <figcaption class="review__author">
+                                    — <cite>Марина К.</cite>, гостя з Ужгорода
+                                </figcaption>
+                            </figure>
+                        </li>
+                        <li>
+                            <figure class="review">
+                                <blockquote class="review__quote" cite="https://aventurarse.example/reviews">
+                                    <p>
+                                        Чуррос із шоколадом і лимонад — наш ритуал на вихідних. Дуже затишно й світло.
+                                    </p>
+                                </blockquote>
+                                <figcaption class="review__author">
+                                    — <cite>Андрій та Оля</cite>, постійні гості
+                                </figcaption>
+                            </figure>
+                        </li>
+                        <li>
+                            <figure class="review">
+                                <blockquote class="review__quote" cite="https://aventurarse.example/reviews">
+                                    <p>
+                                        Приходили компанією: взяли багато тапас на всіх. Усе свіже, а подача — як на
+                                        картинці.
+                                    </p>
+                                </blockquote>
+                                <figcaption class="review__author">— <cite>Тарас Л.</cite>, гість кафе</figcaption>
+                            </figure>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section section--coral">
+                <div class="container cta">
+                    <h2 class="title-md">Готові до пригоди?</h2>
+                    <p class="lead">
+                        Забронюйте столик і приходьте на іспанський обід, вечерю або чуррос із шоколадом.
+                    </p>
+                    <div class="cta__actions">
+                        <a class="btn btn--lemon" href="contacts.html">Забронювати столик</a>
+                        <a class="btn btn--light" href="menu.html">Спершу меню</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="container site-footer__inner">
+                <section>
+                    <h2 class="site-footer__title title-sm">Aventurarse</h2>
+                    <p>Кафе іспанської кухні в Ужгороді. <span lang="es">¡Bienvenidos!</span></p>
+                </section>
+                <section>
+                    <h2 class="site-footer__title title-sm">Де нас знайти</h2>
+                    <address class="site-footer__address">
+                        <span>м. Ужгород, вул. Корзо, 1</span>
+                        <a class="site-footer__link" href="tel:+380311234567">+38 (031) 123-45-67</a>
+                        <a class="site-footer__link" href="mailto:hola@aventurarse.example">hola@aventurarse.example</a>
+                    </address>
+                    <p>Щодня з <time datetime="10:00">10:00</time> до <time datetime="22:00">22:00</time></p>
+                </section>
+                <section>
+                    <h2 class="site-footer__title title-sm">Сторінки</h2>
+                    <ul class="site-footer__list">
+                        <li><a class="site-footer__link" href="index.html">Головна</a></li>
+                        <li><a class="site-footer__link" href="menu.html">Меню</a></li>
+                        <li><a class="site-footer__link" href="paella.html">Страва дня</a></li>
+                        <li><a class="site-footer__link" href="about.html">Про нас</a></li>
+                        <li><a class="site-footer__link" href="contacts.html">Контакти</a></li>
+                    </ul>
+                </section>
+            </div>
+            <p class="container site-footer__copy">
+                © <time datetime="2026">2026</time> Aventurarse. Навчальний проєкт, усі ілюстрації — SVG.
+            </p>
+        </footer>
+    </body>
+</html>

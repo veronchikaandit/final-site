@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="uk">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Контакти та бронювання — Aventurarse</title>
+        <meta
+            name="description"
+            content="Контакти кафе Aventurarse в Ужгороді: адреса, телефон, години роботи та форма бронювання столика."
+        />
+        <meta name="theme-color" content="#fff8ec" />
+        <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&display=swap"
+        />
+        <link rel="stylesheet" href="css/style.css" />
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "ContactPage",
+                "name": "Контакти — Aventurarse",
+                "url": "https://aventurarse.example/contacts.html",
+                "mainEntity": {
+                    "@type": "Restaurant",
+                    "name": "Aventurarse",
+                    "telephone": "+380311234567",
+                    "email": "hola@aventurarse.example",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "вул. Корзо, 1",
+                        "addressLocality": "Ужгород",
+                        "addressRegion": "Закарпатська область",
+                        "addressCountry": "UA"
+                    },
+                    "acceptsReservations": true
+                }
+            }
+        </script>
+    </head>
+    <body class="page">
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a class="brand" href="index.html"
+                    ><img class="brand__logo" src="img/favicon.svg" width="64" height="64" alt="" />Aventurarse</a
+                >
+                <nav class="nav" aria-label="Головна навігація">
+                    <ul class="nav__list">
+                        <li><a class="nav__link" href="index.html">Головна</a></li>
+                        <li><a class="nav__link" href="menu.html">Меню</a></li>
+                        <li><a class="nav__link" href="paella.html">Страва дня</a></li>
+                        <li><a class="nav__link" href="about.html">Про нас</a></li>
+                        <li><a class="nav__link" href="contacts.html" aria-current="page">Контакти</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main class="main">
+            <section class="container page-intro">
+                <h1 class="title-lg">Контакти та бронювання</h1>
+                <p class="lead">Залиште заявку — ми підтвердимо столик телефоном або поштою.</p>
+            </section>
+            <div class="container contact-layout">
+                <form class="form" action="thanks.html" method="get">
+                    <fieldset class="form__group">
+                        <legend class="form__legend">Ваші дані</legend>
+                        <div class="form__row">
+                            <label class="field"
+                                ><span class="field__label field__label--required">Ім’я</span>
+                                <input
+                                    class="field__control"
+                                    type="text"
+                                    name="name"
+                                    required
+                                    minlength="2"
+                                    maxlength="60"
+                                    autocomplete="name"
+                                    pattern="[A-Za-zА-Яа-яІіЇїЄєҐґ’' \-]{2,60}"
+                                    title="Лише літери, мінімум 2 символи"
+                            /></label>
+                            <label class="field"
+                                ><span class="field__label field__label--required">Телефон</span>
+                                <input
+                                    class="field__control"
+                                    type="tel"
+                                    name="phone"
+                                    required
+                                    autocomplete="tel"
+                                    inputmode="tel"
+                                    pattern="\+?[0-9 \-]{10,18}"
+                                    title="Формат: +380 31 123 45 67"
+                            /></label>
+                        </div>
+                        <label class="field"
+                            ><span class="field__label">Електронна пошта</span>
+                            <input class="field__control" type="email" name="email" autocomplete="email"
+                        /></label>
+                    </fieldset>
+                    <fieldset class="form__group">
+                        <legend class="form__legend">Деталі візиту</legend>
+                        <div class="form__row">
+                            <label class="field"
+                                ><span class="field__label field__label--required">Дата</span>
+                                <input
+                                    class="field__control"
+                                    type="date"
+                                    name="date"
+                                    required
+                                    min="2026-12-18"
+                                    max="2027-06-30"
+                            /></label>
+                            <label class="field"
+                                ><span class="field__label field__label--required">Час</span>
+                                <input
+                                    class="field__control"
+                                    type="time"
+                                    name="time"
+                                    required
+                                    min="10:00"
+                                    max="21:00"
+                                    step="900"
+                            /></label>
+                            <label class="field"
+                                ><span class="field__label field__label--required">Кількість гостей</span>
+                                <input
+                                    class="field__control"
+                                    type="number"
+                                    name="guests"
+                                    required
+                                    min="1"
+                                    max="12"
+                                    value="2"
+                            /></label>
+                        </div>
+                        <label class="field"
+                            ><span class="field__label">Привід</span>
+                            <select class="field__control" name="occasion" autocomplete="off">
+                                <option value="">Без особливого приводу</option>
+                                <option value="birthday">День народження</option>
+                                <option value="date">Побачення</option>
+                                <option value="friends">Зустріч із друзями</option>
+                                <option value="family">Сімейний обід</option>
+                            </select></label
+                        >
+                    </fieldset>
+                    <fieldset class="form__group">
+                        <legend class="form__legend">Де сісти</legend>
+                        <div class="choice-list">
+                            <label class="choice"
+                                ><input class="choice__input" type="radio" name="zone" value="hall" checked />У
+                                залі</label
+                            >
+                            <label class="choice"
+                                ><input class="choice__input" type="radio" name="zone" value="window" />Біля
+                                вікна</label
+                            >
+                            <label class="choice"
+                                ><input class="choice__input" type="radio" name="zone" value="terrace" />На
+                                терасі</label
+                            >
+                        </div>
+                        <label class="field"
+                            ><span class="field__label">Побажання</span>
+                            <textarea class="field__control" name="comment" maxlength="400"></textarea>
+                            <span class="field__hint"
+                                >Алергії, дитяче крісло, святковий десерт — до 400 символів.</span
+                            ></label
+                        >
+                        <label class="choice"
+                            ><input
+                                class="choice__input"
+                                type="checkbox"
+                                name="consent"
+                                value="yes"
+                                required
+                            />Погоджуюсь на обробку контактних даних для підтвердження бронювання</label
+                        >
+                    </fieldset>
+                    <p><button class="btn" type="submit">Надіслати заявку</button></p>
+                </form>
+                <div class="detail__col">
+                    <address class="contact-card">
+                        <h2 class="title-sm">Як нас знайти</h2>
+                        <span>м. Ужгород, вул. Корзо, 1</span>
+                        <a class="contact-card__link" href="tel:+380311234567">+38 (031) 123-45-67</a>
+                        <a class="contact-card__link" href="mailto:hola@aventurarse.example"
+                            >hola@aventurarse.example</a
+                        >
+                    </address>
+                    <div class="table-wrap">
+                        <table class="table">
+                            <caption class="table__caption">
+                                Години роботи
+                            </caption>
+                            <thead class="visually-hidden">
+                                <tr>
+                                    <th scope="col">Дні</th>
+                                    <th scope="col">Години</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th class="table__head" scope="row">Пн–Чт</th>
+                                    <td class="table__cell">
+                                        <time datetime="10:00">10:00</time>–<time datetime="22:00">22:00</time>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th class="table__head" scope="row">Пт–Нд</th>
+                                    <td class="table__cell">
+                                        <time datetime="10:00">10:00</time>–<time datetime="23:00">23:00</time>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <aside class="note">
+                        <h2 class="note__title title-sm">Перед візитом</h2>
+                        <p>Паелья готується близько 35 хвилин — замовте її одразу, а тапас — поки чекаєте.</p>
+                    </aside>
+                </div>
+            </div>
+        </main>
+        <footer class="site-footer">
+            <div class="container site-footer__inner">
+                <section>
+                    <h2 class="site-footer__title title-sm">Aventurarse</h2>
+                    <p>Кафе іспанської кухні в Ужгороді. <span lang="es">¡Bienvenidos!</span></p>
+                </section>
+                <section>
+                    <h2 class="site-footer__title title-sm">Де нас знайти</h2>
+                    <address class="site-footer__address">
+                        <span>м. Ужгород, вул. Корзо, 1</span>
+                        <a class="site-footer__link" href="tel:+380311234567">+38 (031) 123-45-67</a>
+                        <a class="site-footer__link" href="mailto:hola@aventurarse.example">hola@aventurarse.example</a>
+                    </address>
+                    <p>Щодня з <time datetime="10:00">10:00</time> до <time datetime="22:00">22:00</time></p>
+                </section>
+                <section>
+                    <h2 class="site-footer__title title-sm">Сторінки</h2>
+                    <ul class="site-footer__list">
+                        <li><a class="site-footer__link" href="index.html">Головна</a></li>
+                        <li><a class="site-footer__link" href="menu.html">Меню</a></li>
+                        <li><a class="site-footer__link" href="paella.html">Страва дня</a></li>
+                        <li><a class="site-footer__link" href="about.html">Про нас</a></li>
+                        <li><a class="site-footer__link" href="contacts.html">Контакти</a></li>
+                    </ul>
+                </section>
+            </div>
+            <p class="container site-footer__copy">
+                © <time datetime="2026">2026</time> Aventurarse. Навчальний проєкт, усі ілюстрації — SVG.
+            </p>
+        </footer>
+    </body>
+</html>

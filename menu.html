@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="uk">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Меню — Aventurarse</title>
+        <meta
+            name="description"
+            content="Меню іспанського кафе Aventurarse: тапас, паелья, тортилья, чуррос, крема каталана та цитрусовий лимонад. Ціни та опис страв."
+        />
+        <meta name="theme-color" content="#fff8ec" />
+        <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&display=swap"
+        />
+        <link rel="stylesheet" href="css/style.css" />
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Menu",
+                "name": "Меню Aventurarse",
+                "inLanguage": "uk",
+                "hasMenuSection": [
+                    {
+                        "@type": "MenuSection",
+                        "name": "Закуски та тапас",
+                        "hasMenuItem": [
+                            {
+                                "@type": "MenuItem",
+                                "name": "Patatas bravas",
+                                "description": "Хрусткі шматочки картоплі, пікантний томатний соус bravas і ніжний часниковий аїолі.",
+                                "image": "https://aventurarse.example/img/dish-bravas.svg",
+                                "offers": {
+                                    "@type": "Offer",
+                                    "price": "140",
+                                    "priceCurrency": "UAH"
+                                }
+                            },
+                            {
+                                "@type": "MenuItem",
+                                "name": "Croquetas de jamón",
+                                "description": "Кремова бешамель із іспанським хамоном у золотистій хрусткій панірці.",
+                                "image": "https://aventurarse.example/img/dish-croquetas.svg",
+                                "offers": {
+                                    "@type": "Offer",
+                                    "price": "165",
+                                    "priceCurrency": "UAH"
+                                }
+                            },
+                            {
+                                "@type": "MenuItem",
+                                "name": "Gazpacho andaluz",
+                                "description": "Освіжаючий суп зі стиглих томатів, огірка й перцю з оливковою олією — для спекотних днів.",
+                                "image": "https://aventurarse.example/img/dish-gazpacho.svg",
+                                "offers": {
+                                    "@type": "Offer",
+                                    "price": "150",
+                                    "priceCurrency": "UAH"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "@type": "MenuSection",
+                        "name": "Основні страви",
+                        "hasMenuItem": [
+                            {
+                                "@type": "MenuItem",
+                                "name": "Paella valenciana",
+                                "description": "Рис із шафраном, курка, морепродукти та овочі, приготовані на відкритому вогні у широкій сковороді.",
+                                "image": "https://aventurarse.example/img/dish-paella.svg",
+                                "offers": {
+                                    "@type": "Offer",
+                                    "price": "390",
+                                    "priceCurrency": "UAH"
+                                }
+                            },
+                            {
+                                "@type": "MenuItem",
+                                "name": "Tortilla española",
+                                "description": "Ніжний омлет із картоплею та цибулею, який подають теплим або кімнатної температури.",
+                                "image": "https://aventurarse.example/img/dish-tortilla.svg",
+                                "offers": {
+                                    "@type": "Offer",
+                                    "price": "180",
+                                    "priceCurrency": "UAH"
+                                }
+                            },
+                            {
+                                "@type": "MenuItem",
+                                "name": "Calamares a la romana",
+                                "description": "Золотисті кільця кальмара з лимоном і легким часниковим соусом.",
+                                "image": "https://aventurarse.example/img/dish-calamares.svg",
+                                "offers": {
+                                    "@type": "Offer",
+                                    "price": "260",
+                                    "priceCurrency": "UAH"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "@type": "MenuSection",
+                        "name": "Десерти та напої",
+                        "hasMenuItem": [
+                            {
+                                "@type": "MenuItem",
+                                "name": "Churros con chocolate",
+                                "description": "Хрусткі палички з заварного тіста з корицею та чашка густого гарячого шоколаду.",
+                                "image": "https://aventurarse.example/img/dish-churros.svg",
+                                "offers": {
+                                    "@type": "Offer",
+                                    "price": "150",
+                                    "priceCurrency": "UAH"
+                                }
+                            },
+                            {
+                                "@type": "MenuItem",
+                                "name": "Crema catalana",
+                                "description": "Ніжний заварний крем із цитрусовою цедрою та тонкою скоринкою карамелі.",
+                                "image": "https://aventurarse.example/img/dish-crema.svg",
+                                "offers": {
+                                    "@type": "Offer",
+                                    "price": "130",
+                                    "priceCurrency": "UAH"
+                                }
+                            },
+                            {
+                                "@type": "MenuItem",
+                                "name": "Limonada",
+                                "description": "Домашній лимонад зі свіжих лимонів і мандаринів, м’ятою та льодом.",
+                                "image": "https://aventurarse.example/img/dish-limonada.svg",
+                                "offers": {
+                                    "@type": "Offer",
+                                    "price": "90",
+                                    "priceCurrency": "UAH"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            }
+        </script>
+    </head>
+    <body class="page">
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a class="brand" href="index.html"
+                    ><img class="brand__logo" src="img/favicon.svg" width="64" height="64" alt="" />Aventurarse</a
+                >
+                <nav class="nav" aria-label="Головна навігація">
+                    <ul class="nav__list">
+                        <li><a class="nav__link" href="index.html">Головна</a></li>
+                        <li><a class="nav__link" href="menu.html" aria-current="page">Меню</a></li>
+                        <li><a class="nav__link" href="paella.html">Страва дня</a></li>
+                        <li><a class="nav__link" href="about.html">Про нас</a></li>
+                        <li><a class="nav__link" href="contacts.html">Контакти</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main class="main">
+            <section class="container page-intro">
+                <h1 class="title-lg">Меню Aventurarse</h1>
+                <p class="lead">
+                    Популярні страви Іспанії: від тапас для компанії до паельї та десертів із цитрусами. Ціни вказано в
+                    гривнях за порцію.
+                </p>
+            </section>
+            <div class="container">
+                <section class="menu-block">
+                    <div class="section__head">
+                        <h2 class="title-md">Закуски та тапас</h2>
+                        <p class="lead">Невеликі порції для компанії — замовляйте кілька й діліться.</p>
+                    </div>
+                    <ul class="card-grid">
+                        <li class="card-grid__item">
+                            <article class="dish-card">
+                                <picture class="dish-card__picture"
+                                    ><img
+                                        class="dish-card__image"
+                                        src="img/dish-bravas.svg"
+                                        width="480"
+                                        height="360"
+                                        alt="Тарілка patatas bravas: золотисті шматочки картоплі з червоним соусом"
+                                        loading="lazy"
+                                /></picture>
+                                <div class="dish-card__body">
+                                    <h3 class="title-sm" lang="es">Patatas bravas</h3>
+                                    <p class="dish-card__origin">Картопля з гострим соусом</p>
+                                    <p class="dish-card__text">
+                                        Хрусткі шматочки картоплі, пікантний томатний соус bravas і ніжний часниковий
+                                        аїолі.
+                                    </p>
+                                    <div class="dish-card__foot">
+                                        <p class="dish-card__price">140 ₴</p>
+                                        <span class="tag">Тапас</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="card-grid__item">
+                            <article class="dish-card">
+                                <picture class="dish-card__picture"
+                                    ><img
+                                        class="dish-card__image"
+                                        src="img/dish-croquetas.svg"
+                                        width="480"
+                                        height="360"
+                                        alt="Золотисті крокети з хамоном і часточка лимона на тарілці"
+                                        loading="lazy"
+                                /></picture>
+                                <div class="dish-card__body">
+                                    <h3 class="title-sm" lang="es">Croquetas de jamón</h3>
+                                    <p class="dish-card__origin">Крокети з хамоном</p>
+                                    <p class="dish-card__text">
+                                        Кремова бешамель із іспанським хамоном у золотистій хрусткій панірці.
+                                    </p>
+                                    <div class="dish-card__foot">
+                                        <p class="dish-card__price">165 ₴</p>
+                                        <span class="tag">Тапас</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="card-grid__item">
+                            <article class="dish-card">
+                                <picture class="dish-card__picture"
+                                    ><img
+                                        class="dish-card__image"
+                                        src="img/dish-gazpacho.svg"
+                                        width="480"
+                                        height="360"
+                                        alt="Миска червоного холодного супу гаспачо з зеленню"
+                                        loading="lazy"
+                                /></picture>
+                                <div class="dish-card__body">
+                                    <h3 class="title-sm" lang="es">Gazpacho andaluz</h3>
+                                    <p class="dish-card__origin">Холодний томатний суп</p>
+                                    <p class="dish-card__text">
+                                        Освіжаючий суп зі стиглих томатів, огірка й перцю з оливковою олією — для
+                                        спекотних днів.
+                                    </p>
+                                    <div class="dish-card__foot">
+                                        <p class="dish-card__price">150 ₴</p>
+                                        <span class="tag">Тапас</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                    </ul>
+                </section>
+                <section class="menu-block">
+                    <div class="section__head">
+                        <h2 class="title-md">Основні страви</h2>
+                        <p class="lead">Серце іспанського столу: рис, яйця й морепродукти.</p>
+                    </div>
+                    <ul class="card-grid">
+                        <li class="card-grid__item">
+                            <article class="dish-card">
+                                <picture class="dish-card__picture"
+                                    ><img
+                                        class="dish-card__image"
+                                        src="img/dish-paella.svg"
+                                        width="480"
+                                        height="360"
+                                        alt="Широка сковорода з паельєю: рис з шафраном, креветки, мідії та лимон"
+                                        loading="lazy"
+                                /></picture>
+                                <div class="dish-card__body">
+                                    <h3 class="title-sm" lang="es">
+                                        <a class="link-arrow" href="paella.html">Paella valenciana</a>
+                                    </h3>
+                                    <p class="dish-card__origin">Паелья по-валенсійськи</p>
+                                    <p class="dish-card__text">
+                                        Рис із шафраном, курка, морепродукти та овочі, приготовані на відкритому вогні у
+                                        широкій сковороді.
+                                    </p>
+                                    <div class="dish-card__foot">
+                                        <p class="dish-card__price">390 ₴</p>
+                                        <span class="tag tag--coral">Основні</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="card-grid__item">
+                            <article class="dish-card">
+                                <picture class="dish-card__picture"
+                                    ><img
+                                        class="dish-card__image"
+                                        src="img/dish-tortilla.svg"
+                                        width="480"
+                                        height="360"
+                                        alt="Круглий шматок іспанської тортильї з вирізаною скибкою"
+                                        loading="lazy"
+                                /></picture>
+                                <div class="dish-card__body">
+                                    <h3 class="title-sm" lang="es">Tortilla española</h3>
+                                    <p class="dish-card__origin">Іспанська тортилья</p>
+                                    <p class="dish-card__text">
+                                        Ніжний омлет із картоплею та цибулею, який подають теплим або кімнатної
+                                        температури.
+                                    </p>
+                                    <div class="dish-card__foot">
+                                        <p class="dish-card__price">180 ₴</p>
+                                        <span class="tag tag--coral">Основні</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="card-grid__item">
+                            <article class="dish-card">
+                                <picture class="dish-card__picture"
+                                    ><img
+                                        class="dish-card__image"
+                                        src="img/dish-calamares.svg"
+                                        width="480"
+                                        height="360"
+                                        alt="Кільця кальмара у клярі з лимоном і соусом"
+                                        loading="lazy"
+                                /></picture>
+                                <div class="dish-card__body">
+                                    <h3 class="title-sm" lang="es">Calamares a la romana</h3>
+                                    <p class="dish-card__origin">Кальмари у клярі</p>
+                                    <p class="dish-card__text">
+                                        Золотисті кільця кальмара з лимоном і легким часниковим соусом.
+                                    </p>
+                                    <div class="dish-card__foot">
+                                        <p class="dish-card__price">260 ₴</p>
+                                        <span class="tag tag--coral">Основні</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                    </ul>
+                </section>
+                <section class="menu-block">
+                    <div class="section__head">
+                        <h2 class="title-md">Десерти та напої</h2>
+                        <p class="lead">Солодке завершення вечора й цитрусова свіжість.</p>
+                    </div>
+                    <ul class="card-grid">
+                        <li class="card-grid__item">
+                            <article class="dish-card">
+                                <picture class="dish-card__picture"
+                                    ><img
+                                        class="dish-card__image"
+                                        src="img/dish-churros.svg"
+                                        width="480"
+                                        height="360"
+                                        alt="Чуррос біля чашки гарячого шоколаду"
+                                        loading="lazy"
+                                /></picture>
+                                <div class="dish-card__body">
+                                    <h3 class="title-sm" lang="es">Churros con chocolate</h3>
+                                    <p class="dish-card__origin">Чуррос з гарячим шоколадом</p>
+                                    <p class="dish-card__text">
+                                        Хрусткі палички з заварного тіста з корицею та чашка густого гарячого шоколаду.
+                                    </p>
+                                    <div class="dish-card__foot">
+                                        <p class="dish-card__price">150 ₴</p>
+                                        <span class="tag tag--sea">Десерти</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="card-grid__item">
+                            <article class="dish-card">
+                                <picture class="dish-card__picture"
+                                    ><img
+                                        class="dish-card__image"
+                                        src="img/dish-crema.svg"
+                                        width="480"
+                                        height="360"
+                                        alt="Крем каталана з карамелізованою скоринкою в білій формі"
+                                        loading="lazy"
+                                /></picture>
+                                <div class="dish-card__body">
+                                    <h3 class="title-sm" lang="es">Crema catalana</h3>
+                                    <p class="dish-card__origin">Каталонський крем</p>
+                                    <p class="dish-card__text">
+                                        Ніжний заварний крем із цитрусовою цедрою та тонкою скоринкою карамелі.
+                                    </p>
+                                    <div class="dish-card__foot">
+                                        <p class="dish-card__price">130 ₴</p>
+                                        <span class="tag tag--sea">Десерти</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="card-grid__item">
+                            <article class="dish-card">
+                                <picture class="dish-card__picture"
+                                    ><img
+                                        class="dish-card__image"
+                                        src="img/dish-limonada.svg"
+                                        width="480"
+                                        height="360"
+                                        alt="Склянка лимонаду з льодом, часточкою лимона та трубочкою"
+                                        loading="lazy"
+                                /></picture>
+                                <div class="dish-card__body">
+                                    <h3 class="title-sm" lang="es">Limonada</h3>
+                                    <p class="dish-card__origin">Цитрусовий лимонад</p>
+                                    <p class="dish-card__text">
+                                        Домашній лимонад зі свіжих лимонів і мандаринів, м’ятою та льодом.
+                                    </p>
+                                    <div class="dish-card__foot">
+                                        <p class="dish-card__price">90 ₴</p>
+                                        <span class="tag tag--sea">Десерти</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+            <section class="section">
+                <div class="container">
+                    <h2 class="title-md">Питання про меню</h2>
+                    <div class="faq">
+                        <details class="faq__item">
+                            <summary class="faq__question">Чи є вегетаріанські страви?</summary>
+                            <p class="faq__answer">
+                                Так: patatas bravas, gazpacho, tortilla española, crema catalana, churros і лимонад не
+                                містять м’яса та риби.
+                            </p>
+                        </details>
+                        <details class="faq__item">
+                            <summary class="faq__question">Які основні алергени?</summary>
+                            <p class="faq__answer">
+                                У меню є глютен, яйця, молоко, молюски та ракоподібні. Перед замовленням повідомте
+                                офіціанта про алергію — ми підкажемо безпечний вибір.
+                            </p>
+                        </details>
+                        <details class="faq__item">
+                            <summary class="faq__question">Скільки готується паелья?</summary>
+                            <p class="faq__answer">
+                                Близько 35 хвилин, адже рис готується до замовлення. Рекомендуємо замовляти її одразу, а
+                                тапас — поки чекаєте.
+                            </p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="container site-footer__inner">
+                <section>
+                    <h2 class="site-footer__title title-sm">Aventurarse</h2>
+                    <p>Кафе іспанської кухні в Ужгороді. <span lang="es">¡Bienvenidos!</span></p>
+                </section>
+                <section>
+                    <h2 class="site-footer__title title-sm">Де нас знайти</h2>
+                    <address class="site-footer__address">
+                        <span>м. Ужгород, вул. Корзо, 1</span>
+                        <a class="site-footer__link" href="tel:+380311234567">+38 (031) 123-45-67</a>
+                        <a class="site-footer__link" href="mailto:hola@aventurarse.example">hola@aventurarse.example</a>
+                    </address>
+                    <p>Щодня з <time datetime="10:00">10:00</time> до <time datetime="22:00">22:00</time></p>
+                </section>
+                <section>
+                    <h2 class="site-footer__title title-sm">Сторінки</h2>
+                    <ul class="site-footer__list">
+                        <li><a class="site-footer__link" href="index.html">Головна</a></li>
+                        <li><a class="site-footer__link" href="menu.html">Меню</a></li>
+                        <li><a class="site-footer__link" href="paella.html">Страва дня</a></li>
+                        <li><a class="site-footer__link" href="about.html">Про нас</a></li>
+                        <li><a class="site-footer__link" href="contacts.html">Контакти</a></li>
+                    </ul>
+                </section>
+            </div>
+            <p class="container site-footer__copy">
+                © <time datetime="2026">2026</time> Aventurarse. Навчальний проєкт, усі ілюстрації — SVG.
+            </p>
+        </footer>
+    </body>
+</html>
